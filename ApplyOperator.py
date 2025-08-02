@@ -1,6 +1,8 @@
 class Solution:
 
     operators = ["+","-","*","/"]
+
+    @staticmethod
     def performOp(op):
         opArr = []
         for tOp in op:
@@ -26,6 +28,7 @@ class Solution:
 
         return opArr.pop()
 
+if __name__ == "__main__":
     #operation string
     opTokens = ["5", "4", "-", "5", "*", "9"]
-    print(performOp(op=opTokens))
+    print(Solution.performOp(op=opTokens))
